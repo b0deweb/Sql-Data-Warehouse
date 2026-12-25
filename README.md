@@ -1,34 +1,87 @@
-# Projet Data Warehouse & Analytics
+# 🚀 Data Warehouse & Analytics Project
 
-Bienvenue sur le repository du projet **Data Warehouse & Analytics** ! 🚀  
-Je suis **Badr Mourafiq**, **Data Analyst**. Ce projet présente une solution complète de data warehousing et d'analytics, de la construction d'un data warehouse jusqu'à la génération d'insights exploitables. Conçu comme un projet de portfolio, il met en valeur les meilleures pratiques du secteur en data engineering et en analytics.
+Bienvenue sur le repository du projet **Data Warehouse & Analytics** !
+
+Ce projet présente une solution complète de **data warehousing** et d'**analytics**, depuis la construction d'un data warehouse moderne jusqu'à la génération d'insights exploitables. Conçu comme un projet de portfolio, il illustre les meilleures pratiques du secteur en **data engineering**, **data modeling** et **analytics**.
 
 ---
+
 ## 🏗️ Data Architecture
 
-La data architecture de ce projet suit la **Medallion Architecture** avec les couches **Bronze**, **Silver** et **Gold** :
-![Data Architecture](docs/data_architecture.png)
+L'architecture de ce projet suit la **Medallion Architecture** structurée en trois couches (**Bronze**, **Silver** et **Gold**) :
 
-1. **Bronze Layer** : Stocke les données brutes telles quelles depuis les systèmes sources. Les données sont ingérées depuis des fichiers CSV vers une base de données SQL Server.
-2. **Silver Layer** : Cette couche inclut les processus de data cleansing, de standardisation et de normalisation afin de préparer les données pour l'analyse.
-3. **Gold Layer** : Héberge les données prêtes pour le métier (business-ready), modélisées selon un **star schema** nécessaire au reporting et à l'analytics.
+<!-- Remplace le chemin ci-dessous par le lien vers ton schéma d'architecture si tu en as ajouté un dans le dépôt -->
+<![Data Architecture](docs/data_architecture.png) -->
+
+1. **Bronze Layer** : Stocke les données brutes telles quelles depuis les systèmes sources. Les données sont ingérées à partir de fichiers CSV vers une base de données **SQL Server**.
+2. **Silver Layer** : Applique les processus de *data cleansing*, de standardisation et de normalisation afin de fiabiliser et préparer les données pour l'analyse.
+3. **Gold Layer** : Héberge les données prêtes pour le métier (*business-ready*), modélisées selon un **star schema** (tables de faits et de dimensions) optimisé pour le reporting et l'analytics.
 
 ---
+
 ## 📖 Project Overview
 
-Ce projet comprend :
+Ce projet couvre l'ensemble du cycle de vie de la donnée analytique :
 
-1. **Data Architecture** : Conception d'un Modern Data Warehouse utilisant la Medallion Architecture avec les couches **Bronze**, **Silver** et **Gold**.
-2. **ETL Pipelines** : Extraction, transformation et chargement des données depuis les systèmes sources vers le data warehouse.
-3. **Data Modeling** : Développement de tables de faits (**fact tables**) et de dimensions (**dimension tables**) optimisées pour les requêtes analytiques.
-4. **Analytics & Reporting** : Création de rapports et de dashboards basés sur SQL pour générer des insights actionnables.
-
-🎯 Ce repository est une excellente ressource pour les professionnels et les étudiants souhaitant mettre en avant leur expertise dans les domaines suivants :
-- SQL Development
-- Data Architect
-- Data Engineering  
-- ETL Pipeline Developer  
-- Data Modeling  
-- Data Analytics  
+- **Data Architecture** : Conception d'un *Modern Data Warehouse* reposant sur la Medallion Architecture (couches Bronze, Silver et Gold).
+- **ETL Pipelines** : Extraction, transformation et chargement des données depuis les systèmes sources vers le data warehouse.
+- **Data Modeling** : Développement de tables de faits (*fact tables*) et de tables de dimensions (*dimension tables*) optimisées pour les requêtes analytiques.
+- **Analytics & Reporting** : Création de rapports et d'analyses basés sur SQL pour produire des insights actionnables.
 
 ---
+
+## 🎯 Compétences & profils ciblés
+
+Ce repository est une ressource pratique pour les professionnels, recruteurs et étudiants souhaitant explorer ou mettre en avant une expertise dans les domaines suivants :
+
+- **SQL Development**
+- **Data Architecture**
+- **Data Engineering**
+- **ETL Pipeline Development**
+- **Data Modeling**
+
+---
+
+## 🛠️ Stack technique & outils
+
+- **SGBD / Base de données** : SQL Server
+- **Conteneurisation** : Docker
+- **Environnement de développement** : VS Code
+- **Langage** : SQL (T-SQL)
+- **Formats sources** : Fichiers CSV
+- **Architecture** : Medallion Architecture (Bronze / Silver / Gold) & Star Schema
+
+---
+
+## 🚀 Mise en place rapide
+
+> *Section à adapter selon le nom exact de tes scripts et fichiers.*
+
+1. Cloner ce repository :
+   ```bash
+   git clone [https://github.com/b0deweb/Sql-Data-Warehouse.git](https://github.com/b0deweb/Sql-Data-Warehouse.git)
+   ```
+2. Démarrer l'instance **SQL Server** dans un conteneur **Docker**.
+3. Ouvrir le projet dans **VS Code** et se connecter au serveur SQL Server (par exemple via l'extension SQL Server / MSSQL).
+4. Exécuter les scripts SQL dans l'ordre des couches :
+   - Initialisation de la base et des schémas (`bronze`, `silver`, `gold`)
+   - Chargement des fichiers CSV dans la **Bronze Layer**
+   - Nettoyage et transformation vers la **Silver Layer**
+   - Création des vues / tables analytiques dans la **Gold Layer**
+
+---
+
+## 👤 About Me
+
+Je suis **Badr Mourafiq**, titulaire d'un **Bac +5 en Big Data & AI** et passionné par le monde des données.
+
+Curieux et orienté impact, j'aime transformer des données brutes en informations fiables et en insights concrets grâce au SQL, au data engineering, à la modélisation et à l'analyse décisionnelle. Ce projet reflète mon approche rigoureuse de la qualité de données et de la conception d'architectures analytiques évolutives.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/badr-mourafiq)
+[![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://[www.notion.so/TON-LIEN-NOTION](https://app.notion.com/p/Data-Warehouse-Project-439a8471ecb98080a23fe061d4303332?source=copy_link))
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/b0deweb)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mourafiqbadr@gmail.com)
+
+---
+
+⭐ Si ce projet t'est utile ou t'inspire, n'hésite pas à laisser une étoile sur le [repository](https://github.com/b0deweb/Sql-Data-Warehouse) !
