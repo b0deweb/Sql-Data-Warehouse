@@ -77,7 +77,7 @@ Je suis **Badr Mourafiq**, titulaire d'un **Bac +5 en Big Data & AI** et passion
 Curieux et orienté impact, j'aime transformer des données brutes en informations fiables et en insights concrets grâce au SQL, au data engineering, à la modélisation et à l'analyse décisionnelle. Ce projet reflète mon approche rigoureuse de la qualité de données et de la conception d'architectures analytiques évolutives.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/badr-mourafiq)
-[![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/Data-Warehouse-Project-439a8471ecb98080a23fe061d4303332?source=copy_link)
+[![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://beneficial-arrow-dca.notion.site/Data-Warehouse-Project-439a8471ecb98080a23fe061d4303332?source=copy_link)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/b0deweb)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mourafiqbadr@gmail.com)
 
