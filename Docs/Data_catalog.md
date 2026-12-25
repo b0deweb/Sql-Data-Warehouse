@@ -6,7 +6,7 @@ Le **Gold Layer** correspond à la représentation des données au niveau busine
 
 ---
 
-### 1. `gold.dim_customers`
+### 1. `Gold.dim_customers`
 
 **Objectif :** Stocke les détails des clients enrichis avec des données démographiques et géographiques.
 
@@ -27,7 +27,7 @@ Le **Gold Layer** correspond à la représentation des données au niveau busine
 
 ---
 
-### 2. `gold.dim_products`
+### 2. `Gold.dim_products`
 
 **Objectif :** Fournit des informations sur les produits et leurs attributs.
 
@@ -49,7 +49,7 @@ Le **Gold Layer** correspond à la représentation des données au niveau busine
 
 ---
 
-### 3. `gold.fact_sales`
+### 3. `Gold.fact_sales`
 
 **Objectif :** Stocke les données transactionnelles de ventes à des fins analytiques.
 
